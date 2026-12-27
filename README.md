@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/mithileshlohakare/Leetcode/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/mithileshlohakare/Leetcode/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/mithileshlohakare/Leetcode/tree/master/0076-minimum-window-substring) |
+| [0131-palindrome-partitioning](https://github.com/mithileshlohakare/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/mithileshlohakare/Leetcode/tree/master/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/mithileshlohakare/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/mithileshlohakare/Leetcode/tree/master/0383-ransom-note) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/mithileshlohakare/Leetcode/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/mithileshlohakare/Leetcode/tree/master/0077-combinations) |
 | [0090-subsets-ii](https://github.com/mithileshlohakare/Leetcode/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/mithileshlohakare/Leetcode/tree/master/0131-palindrome-partitioning) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mithileshlohakare/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0120-triangle](https://github.com/mithileshlohakare/Leetcode/tree/master/0120-triangle) |
+| [0131-palindrome-partitioning](https://github.com/mithileshlohakare/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/mithileshlohakare/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/mithileshlohakare/Leetcode/tree/master/0213-house-robber-ii) |
 | [0396-rotate-function](https://github.com/mithileshlohakare/Leetcode/tree/master/0396-rotate-function) |
