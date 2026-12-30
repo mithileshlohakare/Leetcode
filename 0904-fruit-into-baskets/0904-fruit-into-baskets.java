@@ -1,16 +1,18 @@
 class Solution {
-        public int totalFruit(int[] tree) {
-        Map<Integer, Integer> count = new HashMap<Integer, Integer>();
-        int res = 0, i = 0;
-        for (int j = 0; j < tree.length; ++j) {
-            count.put(tree[j], count.getOrDefault(tree[j], 0) + 1);
-            while (count.size() > 2) {
-                count.put(tree[i], count.get(tree[i]) - 1);
-                if (count.get(tree[i]) == 0) count.remove(tree[i]);
-                i++;
+    public int totalFruit(int[] fruits) {
+        Map<Integer,Integer> mp = new HashMap<>();
+        int result = 0,left = 0;
+        for(int right = 0;right < fruits.length;right++){
+            mp.put(fruits[right],mp.getOrDefault(fruits[right],0) + 1);
+            while(mp.size() > 2){
+               mp.put(fruits[left], mp.get(fruits[left]) - 1);   
+                if(mp.get(fruits[left]) == 0){
+                    mp.remove(fruits[left]);
+                }
+                left++;
             }
-            res = Math.max(res, j - i + 1);
+            result = Math.max(result,right - left + 1);
         }
-        return res;
+        return result;
     }
 }
