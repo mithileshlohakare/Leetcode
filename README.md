@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/mithileshlohakare/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/mithileshlohakare/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/mithileshlohakare/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/mithileshlohakare/Leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mithileshlohakare/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mithileshlohakare/Leetcode/tree/master/0011-container-with-most-water) |
 | [0324-wiggle-sort-ii](https://github.com/mithileshlohakare/Leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0680-valid-palindrome-ii](https://github.com/mithileshlohakare/Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0767-reorganize-string](https://github.com/mithileshlohakare/Leetcode/tree/master/0767-reorganize-string) |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mithileshlohakare/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/mithileshlohakare/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/mithileshlohakare/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/mithileshlohakare/Leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mithileshlohakare/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
