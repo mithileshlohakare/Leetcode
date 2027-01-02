@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/mithileshlohakare/Leetcode/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/mithileshlohakare/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0169-majority-element](https://github.com/mithileshlohakare/Leetcode/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/mithileshlohakare/Leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/mithileshlohakare/Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/mithileshlohakare/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/mithileshlohakare/Leetcode/tree/master/0242-valid-anagram) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/mithileshlohakare/Leetcode/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/mithileshlohakare/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/mithileshlohakare/Leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/mithileshlohakare/Leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/mithileshlohakare/Leetcode/tree/master/0204-count-primes) |
 | [0396-rotate-function](https://github.com/mithileshlohakare/Leetcode/tree/master/0396-rotate-function) |
 | [0836-rectangle-overlap](https://github.com/mithileshlohakare/Leetcode/tree/master/0836-rectangle-overlap) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/mithileshlohakare/Leetcode/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mithileshlohakare/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/mithileshlohakare/Leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/mithileshlohakare/Leetcode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/mithileshlohakare/Leetcode/tree/master/0283-move-zeroes) |
 | [0680-valid-palindrome-ii](https://github.com/mithileshlohakare/Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/mithileshlohakare/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -422,4 +425,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/mithileshlohakare/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/mithileshlohakare/Leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
